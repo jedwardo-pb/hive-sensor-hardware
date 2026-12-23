@@ -43,10 +43,11 @@ used; the `.stl` meshes are provided for any slicer. The integrated
 `...oneplate.3mf` in `print/` lays out the PCB carrier and enclosure together
 for a single print job.
 
-## Related
+## Related projects
 
-- **hive-sensor-v2** — firmware for this board.
-- **hive-sensor-monitor** — logger, dashboard and receiver firmware.
+- [hive-sensor-v2](https://github.com/jedwardo-pb/hive-sensor-v2) — firmware for this board
+- [hive-sensor-monitor](https://github.com/jedwardo-pb/hive-sensor-monitor) — logger, dashboard and receiver firmware
+- [format-hive-devices](https://github.com/jedwardo-pb/format-hive-devices) — flash / read ID / RFID-tag provisioning station
 
 ## License
 
