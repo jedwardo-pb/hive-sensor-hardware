@@ -1,0 +1,8 @@
+# OS / slicer cruft
+.DS_Store
+Thumbs.db
+*.tmp
+# KiCad backups / autosave
+*-backups/
+*.kicad_pcb-bak
+fp-info-cache
